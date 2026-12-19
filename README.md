@@ -1,91 +1,82 @@
-# Hi, I'm Mahesh Kumar 👋
+# Mahesh Kumar
 
-**IT Support & Infrastructure Engineer | Endpoint Support | Troubleshooting & Automation**
+**IT Support & Infrastructure Engineer | Endpoint Operations | IT Automation**
 
-I support day-to-day enterprise IT operations and enjoy turning recurring support tasks into documented, repeatable workflows. My experience spans end-user support, Windows and Linux environments, device deployment, asset management, networking, and technical research support.
+I work on enterprise end-user support and infrastructure operations, with a focus on making support processes reliable, documented, and repeatable. My experience includes Windows and Linux environments, endpoint deployment, IT asset lifecycle activities, networking fundamentals, and technical research workflows.
 
-- 🖥️ **Focus:** IT support, endpoint deployment, IT asset lifecycle, Windows/Linux troubleshooting
-- 🧰 **Tools:** Windows, Ubuntu, Microsoft 365, networking fundamentals, Git, Docker, Python
-- ⚙️ **Building:** Practical Python and PowerShell utilities for IT support
-- 🌐 **Portfolio:** [maheshkrcs-dev.github.io](https://maheshkrcs-dev.github.io/)
-- 💼 **LinkedIn:** [linkedin.com/in/maheshkrcs](https://www.linkedin.com/in/maheshkrcs)
+[Portfolio](https://maheshkrcs-dev.github.io/) · [LinkedIn](https://www.linkedin.com/in/maheshkrcs) · [Repositories](https://github.com/maheshkrcs-dev?tab=repositories)
 
 ---
 
-## Featured Projects
+## What I work on
 
-### 🧰 [IT Support Toolkit](https://github.com/maheshkrcs-dev/it-support-toolkit-)
-Safety-first Python and PowerShell utilities for network diagnostics, basic device information, and Windows system health reporting.
+- **Enterprise IT support:** incident and service-request handling, user support, hardware/software troubleshooting, and peripheral support.
+- **Endpoint & asset operations:** workstation setup, device deployment, asset records, inventory updates, and lifecycle tracking.
+- **Systems:** Windows 10/11, Ubuntu Linux, virtual desktop environments, and practical system administration.
+- **Networking:** TCP/IP, DNS, DHCP, LAN, IP configuration, VPN fundamentals, and connectivity troubleshooting.
+- **Automation:** Python utilities and PowerShell learning projects that turn repeatable support checks into documented workflows.
+- **Tools:** Microsoft 365, Outlook, Teams, OneDrive, Git, GitHub, Docker, Docker Compose, and VS Code.
 
-**Focus:** Input validation, bounded diagnostic checks, unit tests, documentation, and GitHub Actions. Scripts are still being validated on target systems; review the limitations before use.
+## Featured work
 
-### 🧪 [IT Support Home Lab](https://github.com/maheshkrcs-dev/home-lab)
-A growing collection of practical Windows/Linux, virtual-machine, networking, and troubleshooting exercises.
+### [IT Support Toolkit](https://github.com/maheshkrcs-dev/it-support-toolkit-)
+A collection of safety-conscious Python and PowerShell utilities for network diagnostics, basic device information, and read-only Windows health reporting.
 
-**Focus:** Reproducible lab steps, diagnostic commands, evidence, and lessons learned. The repository distinguishes completed exercises from planned work.
+- Python tests and compilation passed the documented six-job GitHub Actions matrix.
+- Uses bounded checks, input validation, and privacy-conscious output.
+- The PowerShell health-check script still requires validation on a Windows endpoint. See the repository for scope and limitations.
 
-### ☁️ [AWS Static Web Hosting](https://github.com/maheshkrcs-dev/aws-static-web-hosting)
-A hands-on project deploying a static website on an EC2 instance using Amazon Linux and Apache.
+### [IT Support Home Lab](https://github.com/maheshkrcs-dev/home-lab)
+Practical notes and exercises covering Windows/Linux setup, virtual machines, networking fundamentals, and systematic troubleshooting. Completed activities are kept separate from planned exercises.
 
-**Focus:** Linux administration, web-server setup, SSH, security groups, and cloud fundamentals.
+### [AWS Static Web Hosting](https://github.com/maheshkrcs-dev/aws-static-web-hosting)
+A hands-on EC2 and Apache static-hosting exercise using Amazon Linux. Documents server setup, SSH access, and security-group configuration.
 
-### 📦 [OldBook — Dockerized Web Application](https://github.com/maheshkrcs-dev/oldbook-docker)
-A PHP and MySQL book-exchange application packaged for local deployment with Docker Compose.
+### [OldBook Dockerized Web Application](https://github.com/maheshkrcs-dev/oldbook-docker)
+A PHP and MySQL book-exchange application packaged with Docker Compose. Demonstrates multi-service configuration, database initialization, and persistent storage.
 
-**Focus:** Containers, service configuration, database initialization, and persistent storage.
+### [COMI-LINGUA](https://github.com/maheshkrcs-dev/COMI-LINGUA)
+A large-scale expert-annotated Hindi-English code-mixed dataset for multitask NLP, associated with my previous work with the LINGO research group at IIT Gandhinagar. See the repository and cited EMNLP 2025 paper for project details.
 
-### 🔤 [COMI-LINGUA](https://github.com/maheshkrcs-dev/COMI-LINGUA)
-A multilingual and code-mixed language research project associated with my previous work at IIT Gandhinagar. See the repository and dataset documentation for project details.
-
----
-
-## Professional Experience
-
-### Engineer – Infrastructure Services · Neurealm
-*July 2026 – Present*
-
-- Support end users and day-to-day enterprise IT operations.
-- Assist with endpoint deployment, workstation setup, and device lifecycle activities.
-- Troubleshoot Windows systems, business applications, peripherals, and connectivity issues.
-- Maintain asset records and coordinate with users and relevant technical teams.
-
-### IIT Gandhinagar · LINGO Research Group
-*June 2024 – February 2026*
-
-Worked in a Linux-based research environment and contributed to technical workflows and multilingual NLP dataset curation and annotation.
-
-### Bharat Electronics Limited (BEL) · IT Support Apprentice
-*March 2022 – March 2023*
-
-Gained hands-on exposure to Windows/Linux installation, VDI, hardware and software troubleshooting, LAN configuration, printers, and user support.
+### [Android System Contributions](https://github.com/maheshkrcs-dev/android-system-contributions)
+An archive of earlier Android ecosystem contributions and device-software testing, documented in the repository.
 
 ---
 
-## Technical Skills
+## Professional experience
 
-| Area | Skills and tools |
+- **Engineer – Infrastructure Services, Neurealm** · July 2026 – Present  
+  Enterprise end-user support, endpoint deployment, workstation setup, Windows troubleshooting, asset records, and coordination with technical teams.
+
+- **IIT Gandhinagar – LINGO Research Group** · June 2024 – February 2026  
+  Linux-based technical workflows and multilingual NLP dataset curation and annotation.
+
+- **IT Support Apprentice, Bharat Electronics Limited (BEL)** · March 2022 – March 2023  
+  Windows/Linux installation, VDI exposure, hardware and software troubleshooting, LAN configuration, printers, and user support.
+
+## Technical toolkit
+
+| Area | Tools and topics |
 |---|---|
-| IT Support | End-user support, endpoint deployment, asset management, hardware/software troubleshooting |
-| Operating Systems | Windows 10/11, Ubuntu Linux |
+| IT operations | End-user support, endpoint deployment, asset management, incident handling |
+| Operating systems | Windows 10/11, Ubuntu Linux |
 | Networking | TCP/IP, DNS, DHCP, LAN, IP configuration, basic VPN troubleshooting |
-| End-User Computing | Microsoft 365, Outlook, Teams, OneDrive, VDI |
-| Automation & Tools | Python, PowerShell (developing), Git, GitHub, Docker, Docker Compose |
-| Development | PHP, HTML/CSS, JavaScript, MySQL |
+| Enterprise tools | Microsoft 365, Outlook, Teams, OneDrive, VDI |
+| Automation & infrastructure | Python, PowerShell (developing), Git, GitHub, Docker, Docker Compose |
+| Development | PHP, HTML, CSS, JavaScript, MySQL |
 
-## Current Learning Priorities
+## Current learning
 
 - PowerShell automation for support workflows
-- Active Directory, Group Policy, and Windows Server
+- Windows Server, Active Directory, and Group Policy
 - Microsoft 365 administration and endpoint management
-- Azure fundamentals and cloud infrastructure
-- Clear technical documentation and reproducible troubleshooting
-
----
+- Microsoft Entra ID and Azure fundamentals
+- Reproducible troubleshooting documentation and practical infrastructure labs
 
 ## Connect
 
-- 🌐 [Portfolio](https://maheshkrcs-dev.github.io/)
-- 💻 [GitHub repositories](https://github.com/maheshkrcs-dev?tab=repositories)
-- 💼 [LinkedIn](https://www.linkedin.com/in/maheshkrcs)
+- **Portfolio:** https://maheshkrcs-dev.github.io/
+- **LinkedIn:** https://www.linkedin.com/in/maheshkrcs
+- **GitHub:** https://github.com/maheshkrcs-dev
 
-*I learn by troubleshooting real problems, documenting what I find, and building small tools that make support work clearer and more repeatable.*
+*I enjoy solving practical technical problems, documenting what works, and building small tools that make IT operations clearer and more repeatable.*
